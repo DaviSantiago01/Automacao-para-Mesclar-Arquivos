@@ -1,0 +1,3 @@
+# Dependências do projeto PDF Merger
+PyPDF2==3.0.1
+streamlit==1.28.1
